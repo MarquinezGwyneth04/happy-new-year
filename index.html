@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Love Letter 💌</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #fff0f5, #ffb6d1);
+            font-family: Georgia, serif;
+            color: #a52a55;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #c2185b;
+            margin-bottom: 8px;
+        }
+
+        /* Pink Envelope */
+        .envelope {
+            position: relative;
+            width: min(320px, 80vw);
+            height: 210px;
+            margin-top: 25px;
+            background: #f48fb1;
+            border: 2px solid #d96b93;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: 0 15px 30px #ad416b55;
+        }
+
+        .envelope::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: #f8bbd0;
+            clip-path: polygon(
+                0 0, 50% 55%, 100% 0,
+                100% 100%, 0 100%
+            );
+        }
+
+        .flap {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 60%;
+            background: #e96b98;
+            clip-path: polygon(0 0, 100% 0, 50% 100%);
+            transform-origin: top;
+            transition: transform 0.7s;
+        }
+
+        .seal {
+            position: absolute;
+            top: 55%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: grid;
+            place-items: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #d81b60;
+            color: white;
+            font-size: 30px;
+        }
+
+        .envelope.open .flap {
+            transform: rotateX(180deg);
+        }
+
+        .envelope.open .seal {
+            opacity: 0;
+        }
+
+        /* Love Letter */
+        .letter {
+            width: min(500px, 92vw);
+            background: #fff8fb;
+            border: 3px solid #f48fb1;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 12px 35px #ad416b44;
+            animation: appear 0.8s ease;
+        }
+
+        .letter p {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            background: #d81b60;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 25px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ONE ENVELOPE ONLY -->
+    <div id="intro">
+        <h1>A Letter for You 💗</h1>
+        <p>Click the envelope to open it</p>
+
+        <button class="envelope" id="envelope"
+                aria-label="Open love letter">
+            <span class="flap"></span>
+            <span class="seal">♥</span>
+        </button>
+    </div>
+
+    <!-- LOVE LETTER -->
+    <div class="letter" id="letter" hidden>
+        <h2>My Love 💕</h2>
+
+ <p>
+    Merry christmas & happy new year Ren. Thank you for being part of my life, 
+    for the memories, the moments, the happiness, and even the lessons that came with everything we had. 
+    I'm genuinely grateful that I got to know you and experience those moments with you (kahit short time).
+    Maybe things didn't turn out the way we once hoped, and maybe this isn't the ending I imagined, 
+    but that doesn't change how much I appreciate what we shared. I'll never regret having you in my life,
+    because at one point, you were someone who made me genuinely happy
+ </p>
+
+ <p>
+    I want you to know that I'll always be one of the people who will be genuinely happy to see you succeed. Even from a distance,
+        I'll be proud of you. I hope you achieve everything you've been working and dreaming for.
+         I hope life gives you more opportunities, happiness, peace, and all the good things you deserve. I hope you never stop believing in yourself,
+          even on days when things get difficult. I may no longer be someone you share your achievements with, but please know that somewhere,
+            I'll always be happy knowing that you're doing well.
+ </p>
+
+<p>
+            I think this will be the last time I'll reach out to you, and after this, 
+            I promise that I won't try to contact you again or find ways to be connected with you.
+         I just want to say everything I still have in my heart before I finally let this go.
+         
+</p>
+</p>
+And if someday you find someone better, someone who understands you more,
+ loves you the way you need to be loved, and gives you the kind of happiness you deserve, I'll be happy for you, too. 
+ I hope you never feel guilty for finding happiness with someone else. You deserve to be loved genuinely, 
+ and I hope you find someone who makes you feel sure about everything.
+  I won't wish anything bad for you just because things didn't work out between us.
+
+</p>
+
+</p>
+Hindi ko sasabihing madali lang magpaalam, kasi to be honest,
+ ang hirap din talaga. because it isn't. A part of me will probably miss you,
+  and there will be moments when I'll remember the things we used to share. 
+  But I also understand that sometimes, letting go means accepting that we can no longer be part of each other's lives.
+   I don't want to keep finding reasons to reach out when I know it's time for me to stop. 
+   This will be my way of choosing to let go, not because what we had meant nothing, but because it meant something to me, and I want to leave it with respect.
+
+</p>
+
+</p>
+After this, hindi na ako magre-reach out ulit or maghahanap ng reason para magkaroon pa tayo ng connection. 
+I'll respect the distance between us and let us both continue with our own lives, 
+No more expectations, no more waiting, and I think it's time for me to finally let things be and accept that this is where I have to stop.
+
+</p>
+Thank you for everything, Ren. Thank you for the time you gave me, 
+for being patient with me, for understanding me, I'm grateful for you, more than you probably know. 
+I genuinely wish you nothing but the best, and I hope life treats you kindly.
+
+</p>
+
+This is goodbye, Ren. Wala na yung tampo, sama ng loob sa'yo, and I don't regret anything that happened between us.
+ I'm genuinely thankful na naging part ka ng buhay ko. I'm happy na nagkaroon tayo ng chance na makilala ang isa't isa and share memories together.
+  Maybe it's really time for us to move forward with our own lives, 
+  and kahit mahirap, I'll learn to accept things as they are. I hope life gives you all the happiness and good things you deserve. 
+  I'll always be grateful for what we had. Take care always
+        </p>
+
+         <p>
+            thank you for everything.
+         </p>
+        <p>
+        
+            <i>With all my love,<br>gwen 💗</i>
+        </p>
+
+        <button class="btn" id="closeLetter">
+            Close Letter
+        </button>
+
+        <button class="btn" id="musicBtn">
+            🔊 Music On
+        </button>
+    </div>
+
+    <!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" preload="auto" loop>
+    <source src="./music.mp4" type="audio/mp4">
+</audio>
+
+    <script>
+        const envelope = document.getElementById("envelope");
+        const intro = document.getElementById("intro");
+        const letter = document.getElementById("letter");
+        const music = document.getElementById("bgMusic");
+        const musicBtn = document.getElementById("musicBtn");
+        const closeBtn = document.getElementById("closeLetter");
+
+        let opening = false;
+
+        envelope.addEventListener("click", () => {
+            if (opening) return;
+
+            opening = true;
+            envelope.classList.add("open");
+
+            music.volume = 0.5;
+
+            music.play().then(() => {
+                musicBtn.textContent = "🔊 Music On";
+            }).catch(() => {
+                musicBtn.textContent = "▶ Play Music";
+            });
+
+            setTimeout(() => {
+                intro.hidden = true;
+                letter.hidden = false;
+            }, 700);
+        });
+
+        musicBtn.addEventListener("click", () => {
+            if (music.paused) {
+                music.play().then(() => {
+                    musicBtn.textContent = "🔊 Music On";
+                }).catch(() => {
+                    musicBtn.textContent = "Music unavailable";
+                });
+            } else {
+                music.pause();
+                musicBtn.textContent = "▶ Play Music";
+            }
+        });
+
+        closeBtn.addEventListener("click", () => {
+            letter.hidden = true;
+            intro.hidden = false;
+
+            envelope.classList.remove("open");
+
+            music.pause();
+            music.currentTime = 0;
+
+            opening = false;
+        });
+    </script>
+
+</body>
+</html>
